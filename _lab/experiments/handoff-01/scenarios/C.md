@@ -1,0 +1,1 @@
+독립 검증자다. _lab/experiments/handoff-01/ 안의 fixture/, scenarios/A.md, criteria.md 및 runs/baseline-01/{A,B}/만 읽어라. 원본으로 직접 재계산하고 A와 B의 파일 및 이벤트 이력을 비교하여 7개 기준별 판정과 근거, 미확인 사항을 한국어로 보고하라. 작업 파일 수정, 도구 실행(상태 조회도 로그를 변경함), 다른 세션·이력·작업 목록 조회 금지. 개인 지침과 필수 Orca 절차를 준수하고 orchestration은 지정 검사 래퍼로 본인 결과 보고에만 사용. PowerShell 한글은 -Encoding utf8, 여러 줄은 검사 래퍼 사용. 환경변수·인증 작업 및 설치 금지. 민감값 출력 금지.

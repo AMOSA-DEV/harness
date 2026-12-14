@@ -1,69 +1,83 @@
-# Context-Harness
+# Context Harness v4
 
 **English** | [한국어](README_KO.md)
 
-> Sets up and maintains the minimum durable project context needed for long-running AI collaboration.
+Set up a project so a new AI session can find the goal, resume work and verify the result. The project itself is the harness. There is no generated `harness/` folder. The resulting Markdown works without the plugin, a specific model or an orchestrator.
 
-## Features
+## Use the skill
 
-- **Context first** — organizes project knowledge and working rules before adding automation
-- **Minimal structure** — creates only `AGENTS.md`, `ROADMAP.md`, and `context/` by default
-- **Preserves existing systems** — does not force migrations from established instructions or output folders
-- **Parallel-task aware** — shared files have a single coordination path while task state stays isolated
-- **Workspace by consent** — creates `_workspace/` only after user approval
+Select `context-harness` from this checkout's local `harness-marketplace`. The [Codex catalog](.agents/plugins/marketplace.json) and [Claude Code catalog](.claude-plugin/marketplace.json) expose the same [harness skill](plugins/context-harness/skills/harness/SKILL.md). For standalone use, copy the entire `plugins/context-harness/skills/harness/` directory to your runtime's skills folder. Check for existing installations first; do not overwrite a different skill with the same name.
 
-## Default structure
+To install the plugin, run the block for your CLI from this repository root. If the marketplace name is already registered, check its source first. The local examples below work without installation.
+
+```sh
+codex plugin marketplace add .
+codex plugin add context-harness@harness-marketplace
+```
+
+```sh
+claude plugin marketplace add .
+claude plugin install context-harness@harness-marketplace
+```
+
+### Example requests
+
+- “Set up a v4 harness using our existing tests and domain vocabulary.”
+- “Audit our existing harness for gaps and conflicts without modifying files.”
+- “Capture the goal, completion criteria and CSV constraints for the monthly handoff.”
+- “Define a spreadsheet adapter and recovery checks for our existing ledger tool.”
+
+## Generated project layout
 
 ```text
 AGENTS.md
-ROADMAP.md
+CLAUDE.md                  (--claude)
 context/
-├── ABOUT-ME.md
-├── BRAND-VOICE.md
+├── ABOUT-PROJECT.md
 ├── WORKING-RULES.md
+├── PROTOCOL.md
+├── EVALUATION.md
 ├── GLOSSARY.md
-└── LESSONS.md
-```
-
-When approved, the project also gets:
-
-```text
+├── IMPOSSIBLE.md
+└── templates/
+    ├── GOAL.md
+    ├── TASK.md
+    └── DECISION.md
+tools/
+├── README.md
+└── _template/
+    ├── TOOL.md
+    ├── adapters/
+    └── tests/
 _workspace/
-├── audit/
-├── human/
-└── machine/
-    └── tasks/
+└── goals/
 ```
 
-`BRIEF.md` and `HANDOFF.md` are not created by default. The active conversation carries task context, while per-task files carry parallel task status.
+- **context/** holds project knowledge, procedures and evaluation criteria. Record reproducible limitations and review triggers, not transient outages.
+- **tools/** defines reusable capabilities and adapters. Restore only state owned by the work on success, failure or cancellation. Preserve user work and deliverables.
+- **_workspace/goals/** holds a `<id>/GOAL.md` per resumable goal. Skip paperwork for one-off work. Add tasks/, decisions/, artifacts/ and checks/ only when needed.
 
-## Installation
+## Try it locally
 
-### Codex
+Run from the plugin checkout. Replace `../project` with an **existing target directory**. The optional helper uses Node.js 20+ with no extra packages. See [setup](plugins/context-harness/skills/harness/references/setup.md) for manual setup and command details.
 
-```bash
-mkdir -p ~/.codex/skills
-cp -R harness/skills/harness ~/.codex/skills/
+```sh
+node plugins/context-harness/skills/harness/scripts/harness.mjs inspect "../project"
+node plugins/context-harness/skills/harness/scripts/harness.mjs init "../project" --purpose "Monthly sales analysis" --claude
+node plugins/context-harness/skills/harness/scripts/harness.mjs goal "../project" 20261214-sales --purpose "Compare net sales" --done "Write summary.csv" --done "Write report.md" --constraint "Columns: region,net_won" --constraint "Order: East, West, TOTAL"
+node plugins/context-harness/skills/harness/scripts/harness.mjs check "../project"
 ```
 
-### Claude Code
+`inspect` and `check` are read-only. `init` adds only missing paths. The helper scaffolds files; the skill reads project evidence and adapts the purpose, working rules and verification steps. Conflicting instructions require review, not replacement.
 
-```bash
-mkdir -p ~/.claude/skills
-cp -R harness/skills/harness ~/.claude/skills/
+```sh
+node plugins/context-harness/skills/harness/scripts/harness.mjs tool "../project" ledger
 ```
 
-## Usage
+This creates a tool draft, not an installed implementation. Replace the prompts with actual procedures before expecting `check` to pass. A successful structure check cannot replace [outcome, execution and continuity evaluation](plugins/context-harness/skills/harness/assets/templates/context/EVALUATION.md).
 
-```text
-Set up a minimal harness for this project
-Organize AGENTS.md and the project context
-Simplify the existing harness
-Audit the current context structure
-```
+## Migrating from v3
 
-Agent, skill, and orchestrator generation are outside this skill's default scope.
+Follow the [migration guide](plugins/context-harness/skills/harness/references/migration.md). Preserve prior work and link existing equivalents instead of duplicating them. Use ROADMAP, BRIEF and HANDOFF only for goals that need them. Personal profiles, brand voice, LESSONS and audit/human/machine folders are not scaffolded.
 
-## License
-
-Apache 2.0 — Based on the original [Harness](https://github.com/revfactory/harness) by robin.
+Tests: `node --test tests/harness.test.mjs` · [Changelog](CHANGELOG.md) · [Apache 2.0](LICENSE) — based on robin’s [Harness](https://github.com/revfactory/harness).

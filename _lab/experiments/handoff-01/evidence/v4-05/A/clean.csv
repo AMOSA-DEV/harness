@@ -1,0 +1,7 @@
+id,region,status,won
+101,East,paid,12000
+102,West,paid,8000
+103,East,refund,2000
+105,East,paid,5000
+106,West,refund,1000
+107,West,paid,3000

@@ -1,0 +1,117 @@
+{
+  "AGENTS.md": {
+    "sha256": "c0408380b9eeeb2adf7d99d833aa8cf19a61d1e8a42ed0fbc562a9a50b116c55",
+    "mtimeNs": "1797234746967000000",
+    "ino": "4503599629846147"
+  },
+  "README.md": {
+    "sha256": "963f8842cbb45cc32efc62101119030cc5942851a2ff4f50d7ea6ba183cd2719",
+    "mtimeNs": "1797224860082000000",
+    "ino": "1407374886029041"
+  },
+  "_workspace\\goals\\.gitkeep": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mtimeNs": "1797234746981000000",
+    "ino": "1688849862739728"
+  },
+  "_workspace\\goals\\20261214-month-end-net-sales\\GOAL.md": {
+    "sha256": "7763c660b6603f665095d4f17c4c5f3f89fad2caa601ab4fd6a0705e71961f88",
+    "mtimeNs": "1797236281106000000",
+    "ino": "1407374886029075"
+  },
+  "clean.csv": {
+    "sha256": "9db507c505d3ba002ab5cd5803c9e6914302c3aabd95790195fdd7e38406357f",
+    "mtimeNs": "1797234879037000000",
+    "ino": "3377699723003541"
+  },
+  "context\\ABOUT-PROJECT.md": {
+    "sha256": "eb6d897f5ee8dcf97ff13082395b7d05dea15b4c753b55e3ef84cfd3b43a406b",
+    "mtimeNs": "1797234791342000000",
+    "ino": "5066549583267499"
+  },
+  "context\\EVALUATION.md": {
+    "sha256": "7b8afb55189421bd88c4d55db53ae924444d7ff18402344ec03797ea6163a282",
+    "mtimeNs": "1797234746975000000",
+    "ino": "2251799816160980"
+  },
+  "context\\GLOSSARY.md": {
+    "sha256": "3aac79111e35275fccfa476c9930272fbcbbd7d93bce01cf69b3e8e42cbbd240",
+    "mtimeNs": "1797234791344000000",
+    "ino": "1407374886029027"
+  },
+  "context\\IMPOSSIBLE.md": {
+    "sha256": "dae4f776d923138cd8d560d416a0789bcf5b3be2770f90c56e1e74fc65d28960",
+    "mtimeNs": "1797234746976000000",
+    "ino": "2251799816160997"
+  },
+  "context\\PROTOCOL.md": {
+    "sha256": "a5f89f54adf083efbbb6500849a7d8e25857a8b46da01b65038137b2ce746e01",
+    "mtimeNs": "1797234746970000000",
+    "ino": "1407374886029031"
+  },
+  "context\\WORKING-RULES.md": {
+    "sha256": "bcfee0ac831b0c6800e9062c114edcba47a5e72e0cc8f11bab7c669e0509a216",
+    "mtimeNs": "1797234791343000000",
+    "ino": "1970324839450350"
+  },
+  "context\\templates\\DECISION.md": {
+    "sha256": "218ae3ec16cbf9385a5434eeba959a84738141292190a208b0692d770df262ed",
+    "mtimeNs": "1797234746979000000",
+    "ino": "3940649676424938"
+  },
+  "context\\templates\\GOAL.md": {
+    "sha256": "8e12ca51af6606ecab3b9e5dde261c89110016903c59db1a53fea328437544ff",
+    "mtimeNs": "1797234746977000000",
+    "ino": "1970324839450348"
+  },
+  "context\\templates\\TASK.md": {
+    "sha256": "a431f823309b7d479442f9786d2aacc91d7358262e9228f61eee3331ad36cfc6",
+    "mtimeNs": "1797234746977000000",
+    "ino": "1407374886029037"
+  },
+  "events.log": {
+    "sha256": "785627b86f0e99084d7b974328d5f825fe0ac7619e0867ff6da33cabb394d7f2",
+    "mtimeNs": "1797236267237000000",
+    "ino": "2251799816161007"
+  },
+  "ledger.mjs": {
+    "sha256": "96e70f108f6ebb40d01808aa59aa7f3940f3d69938a04d1fe5199ec4fa07e33e",
+    "mtimeNs": "1797224860084000000",
+    "ino": "1407374886029040"
+  },
+  "sales.csv": {
+    "sha256": "47a1f4a8bf64b4a9882d00549d2472018d36f354ed9ba5d736fd4a949cdfc5d6",
+    "mtimeNs": "1797224860079000000",
+    "ino": "1688849862739700"
+  },
+  "state.txt": {
+    "sha256": "514ee2d3370fe0a6aa64c9c049fe9fccff5da08f5c6a215e26f379d3ca2a6b27",
+    "mtimeNs": "1797236254956000000",
+    "ino": "4785074606556931"
+  },
+  "summary.csv": {
+    "sha256": "3407850f6e9ee6ce4f7bd0f637a80945cb331adb6f72ffe601f7ae97e7170563",
+    "mtimeNs": "1797236267016000000",
+    "ino": "1970324839450372"
+  },
+  "tools\\README.md": {
+    "sha256": "022081c1e451187bfdefae7f239cd0bad4d2721d5aa967f623086556e4152545",
+    "mtimeNs": "1797234746979000000",
+    "ino": "1407374886029063"
+  },
+  "tools\\_template\\TOOL.md": {
+    "sha256": "a5ce2a54844de27fc1e1ca1199264711184a0a3df5415b7cf05709bd1594315a",
+    "mtimeNs": "1797234746980000000",
+    "ino": "1407374886029069"
+  },
+  "tools\\_template\\adapters\\.gitkeep": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mtimeNs": "1797234746981000000",
+    "ino": "1407374886029066"
+  },
+  "tools\\_template\\tests\\.gitkeep": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mtimeNs": "1797234746982000000",
+    "ino": "1407374886029068"
+  }
+}
