@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased — 4.0.0
+## Unreleased
+
+## 4.0.0 — 2026-12-14
 
 - Replace v3's mandatory roadmap and personal context with portable project instructions, goal-based workspaces and reusable tool definitions.
 - Separate outcome, execution and continuity checks. Define reset and recovery for every tool.
