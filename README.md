@@ -24,6 +24,7 @@ claude plugin install context-harness@harness-marketplace
 
 - “Set up a v4 harness using our existing tests and domain vocabulary.”
 - “Audit our existing harness for gaps and conflicts without modifying files.”
+- “Find duplicate rules, compare a proposed consolidation on the same task, and show me the diff before applying it.”
 - “Capture the goal, completion criteria and CSV constraints for the monthly handoff.”
 - “Define a spreadsheet adapter and recovery checks for our existing ledger tool.”
 

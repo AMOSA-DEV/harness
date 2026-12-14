@@ -8,7 +8,7 @@
       "name": "context-harness",
       "source": "./plugins/context-harness",
       "description": "프로젝트 지식과 규칙, 재사용 도구, 목표별 작업 공간을 구성하고 결과와 인계 기준을 점검합니다.",
-      "version": "4.0.0",
+      "version": "4.1.0",
       "category": "Productivity"
     }
   ],
