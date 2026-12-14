@@ -54,6 +54,25 @@ test('inspect and check never create files; init is portable and repeatable', t 
   run(0, 'check', '--claude');
 });
 
+test('rule reviews travel with the project and preserve custom evaluation criteria', t => {
+  const { path, run } = project(t);
+  run(0, 'init', '--claude');
+  const file = path('context/EVALUATION.md');
+  const evaluation = read(file);
+  assert.equal(evaluation, read(join(skill, 'assets/templates/context/EVALUATION.md')));
+  assert.match(evaluation, /^## 작업환경 개선$/m);
+  assert.match(evaluation, /\(templates\/DECISION\.md\)/);
+  assert.doesNotMatch(evaluation, /\.harness\/|harness-loop/);
+  const custom = evaluation + '\n추가 기준: 월말 CSV의 열 순서를 검증한다.\n';
+  writeFileSync(file, custom);
+  run(0, 'inspect', '--claude');
+  run(0, 'check', '--claude');
+  assert.deepEqual(run(0, 'init', '--claude').created, []);
+  assert.equal(read(file), custom);
+  assert.deepEqual(readdirSync(path('_workspace/goals')), ['.gitkeep']);
+  assert.ok(!existsSync(path('.harness')));
+});
+
 test('v3 content and authored rules survive; incomplete entry points are reported', t => {
   const { path, run } = project(t);
   const originals = ['AGENTS.md', 'CLAUDE.md', 'context/WORKING-RULES.md', 'context/LESSONS.md',
@@ -149,7 +168,7 @@ test('both plugin manifests expose the same v4 skill; bundled references resolve
   const listing = data('.claude-plugin/marketplace.json').plugins[0];
   for (const item of [claude, codex, listing]) {
     assert.equal(item.name, 'context-harness');
-    assert.equal(item.version, '4.0.0');
+    assert.equal(item.version, '4.1.0');
   }
   const local = data('.agents/plugins/marketplace.json').plugins[0];
   assert.equal(local.name, codex.name);

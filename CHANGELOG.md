@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 4.1.0 — 2026-12-14
+
+- Add read-only rule reviews and controlled before/after comparisons to the shared harness skill and evaluation template. Keep evidence and decisions with the relevant goal.
+
 ## 4.0.0 — 2026-12-14
 
 - Replace v3's mandatory roadmap and personal context with portable project instructions, goal-based workspaces and reusable tool definitions.
