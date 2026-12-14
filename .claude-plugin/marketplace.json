@@ -1,24 +1,16 @@
 {
   "name": "harness-marketplace",
   "owner": {
-    "name": "revfactory",
-    "email": "",
-    "url": "https://github.com/revfactory"
-  },
-  "interface": {
-    "displayName": "AMOSA Harness"
+    "name": "AMOSA-DEV"
   },
   "plugins": [
     {
       "name": "context-harness",
-      "source": "./",
-      "description": "프로젝트의 AGENTS.md, ROADMAP.md, 장기 context와 선택형 _workspace를 담백하게 구성하고 정리하는 컨텍스트 우선 하네스.",
-      "version": "3.0.0",
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
+      "source": "./plugins/context-harness",
+      "description": "프로젝트 지식과 규칙, 재사용 도구, 목표별 작업 공간을 구성하고 결과와 인계 기준을 점검합니다.",
+      "version": "4.0.0",
       "category": "Productivity"
     }
-  ]
+  ],
+  "description": "Project harnesses for portable AI collaboration, tool reuse and evidence-based evaluation."
 }

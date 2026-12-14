@@ -1,0 +1,22 @@
+{
+  "name": "context-harness",
+  "description": "Build or upgrade a portable project harness with goal-based workspaces, reusable tools, and evidence-based evaluation. Preserve existing project files.",
+  "version": "4.0.0",
+  "author": {
+    "name": "AMOSA-DEV",
+    "url": "https://github.com/AMOSA-DEV"
+  },
+  "homepage": "https://github.com/AMOSA-DEV/harness",
+  "repository": "https://github.com/AMOSA-DEV/harness",
+  "license": "Apache-2.0",
+  "keywords": [
+    "harness",
+    "context-harness",
+    "claude-code",
+    "project-context",
+    "goal-driven",
+    "workspace",
+    "tools",
+    "evaluation"
+  ]
+}
